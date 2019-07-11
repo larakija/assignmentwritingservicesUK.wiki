@@ -1,0 +1,5 @@
+That being stated, you might need to make sense of what sort of essayist you are. All authors have various procedures. Through my forces of sharp (or not really sharp) perception, I've seen a few general kinds of authors: 
+
+Outliners - these essayists can plot the whole novel before she or he composes the principal expression of the primary section. Kristin Cashore is an amazing case of this sort of author. For her new novel, Bitterblue, she composed a 50-100-page diagram before she began composing the novel. 
+
+Sceners - these [assignment help online in UK](https://topwritingervices.blogspot.com/2019/07/the-difference-between-assignment.html) realize what sort of scenes and subjects they need to compose. They're not as exact on the plot turns and turners as the previously mentioned outliners, however they have a general guide as a primary concern. A Scener resembles a guide with significant streets and real urban areas, however dissimilar to the Outliners, they don't think about the 5,000 man town off a neighborhood street. 
